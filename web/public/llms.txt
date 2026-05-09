@@ -1,0 +1,48 @@
+# Tıkla (tikla.to)
+
+> Türkiye'nin deep link destekli link-in-bio platformu. İçerik üreticileri için bio link sayfası oluşturma, analitik, QR kod ve çoklu sayfa yönetimi.
+
+## Hakkında
+
+Tıkla, Türk içerik üreticileri için geliştirilmiş bir link-in-bio SaaS platformudur. Kullanıcılar tek bir sayfa üzerinden tüm sosyal medya hesaplarını, web sitelerini, e-ticaret mağazalarını ve diğer bağlantılarını paylaşabilir. Platform, deep link teknolojisi sayesinde linklerin doğrudan ilgili uygulamada açılmasını sağlar.
+
+## Temel Özellikler
+
+- **Link-in-Bio Sayfaları**: Tüm bağlantıları tek bir özelleştirilebilir sayfada toplama
+- **Deep Link Teknolojisi**: Instagram, TikTok, YouTube gibi uygulamalarda linklerin doğrudan uygulama içinde açılması (3-5x daha yüksek dönüşüm)
+- **Gerçek Zamanlı Analitik**: Tıklama, ziyaretçi, cihaz ve konum bazlı detaylı istatistikler
+- **QR Kod Oluşturucu**: Özelleştirilebilir QR kodlar (renk, logo, tasarım)
+- **Çoklu Sayfa Desteği**: Farklı projeler için bağımsız sayfalar (Pro: 3, İşletme: sınırsız)
+- **50+ Tema**: Hazır tasarım şablonları ve tam özelleştirme
+- **Ajans Modu**: Birden fazla müşteri profilini tek panelden yönetme
+- **Zamanlanmış Linkler**: Kampanya başlangıç/bitiş tarihi belirleme
+- **50+ Uygulama Desteği**: Instagram, TikTok, YouTube, Spotify, X, Discord, WhatsApp ve daha fazlası
+
+## Fiyatlandırma
+
+- **Ücretsiz**: 1 sayfa, sınırsız link, 3 tema, 7 gün analitik
+- **Pro**: ₺79/ay (yıllık ₺63/ay) — 3 sayfa, deep link, tüm temalar, 90 gün analitik
+- **İşletme**: ₺199/ay (yıllık ₺159/ay) — sınırsız sayfa, özel CSS, API erişimi, takım yönetimi
+
+## Hedef Kitle
+
+Türk içerik üreticileri, influencer'lar, küçük işletmeler, e-ticaret satıcıları, ajanslar.
+
+## Önemli Sayfalar
+
+- Ana Sayfa: https://tikla.to
+- Özellikler: https://tikla.to/features
+- Fiyatlar: https://tikla.to/pricing
+- Şablonlar: https://tikla.to/templates
+- Blog: https://tikla.to/blog
+- SSS: https://tikla.to/faq
+- Hakkımızda: https://tikla.to/about
+- İletişim: https://tikla.to/contact
+- Linktree Karşılaştırma: https://tikla.to/linktree-turkce-alternatifi
+
+## İletişim
+
+- Web: https://tikla.to
+- X (Twitter): @tikla_to
+- Instagram: @tikla.to
+- E-posta: destek@tikla.to

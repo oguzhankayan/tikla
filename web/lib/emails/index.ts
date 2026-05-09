@@ -1,0 +1,21 @@
+export { sendEmail } from "./send-email";
+export {
+  welcomeEmail,
+  trialStartedEmail,
+  trialEndingSoonEmail,
+  trialExpiredEmail,
+  trialExpiredReminderEmail,
+  trialEndedSubscriptionContinuesEmail,
+  paymentSuccessEmail,
+  planUpgradedEmail,
+  planWelcomeEmail,
+  subscriptionCancelledEmail,
+  paymentFailedEmail,
+  paymentFinalWarningEmail,
+  weeklyDigestEmail,
+  referralSuccessEmail,
+  firstClickEmail,
+  hundredClicksEmail,
+  agencyInviteEmail,
+  agencyInviteNewUserEmail,
+} from "./templates";
